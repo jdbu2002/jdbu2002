@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Schibsted+Grotesk&weight=600&size=26&duration=3200&pause=900&color=2F6F9F&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+David+%F0%9F%91%8B;Tech+Lead+%C2%B7+Senior+Full-Stack+Engineer;TypeScript+%C2%B7+Next.js+%C2%B7+Serverless+AWS;Software+for+clinical+research+%26+sustainability" alt="Hi, I'm David. Tech Lead and Senior Full-Stack Engineer." />
+<img src="https://readme-typing-svg.demolab.com?font=Schibsted+Grotesk&weight=600&size=26&duration=3200&pause=900&color=2F6F9F&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+David+%F0%9F%91%8B;Tech+Lead+%C2%B7+Full-Stack+Engineer;TypeScript+%C2%B7+AWS+%C2%B7+AI+Agents;Software+for+clinical+research+%26+sustainability" alt="Hi, I'm David. Tech Lead and Full-Stack Engineer." />
 
 **Josué David Briceño Urquijo** · Tech Lead at Integra IT · Bogotá, Colombia 🇨🇴 · Remote
 
@@ -14,11 +14,11 @@
 
 ```ts
 const david = {
-  role: "Tech Lead · Senior Full-Stack Engineer",
+  role: "Tech Lead · Full-Stack Engineer (TypeScript, AWS, AI Agents)",
   company: "Integra IT", // tech company of Endpoints, a clinical research partner network
   experience: "4 years",
-  domains: ["clinical research (FDA 21 CFR Part 11)", "sustainability"],
-  leading: "a team of 6 developers",
+  domains: ["clinical research (FDA 21 CFR Part 11, CDISC SDTM)", "sustainability"],
+  leading: "a Scrum team of 6 developers",
   studying: "M.Sc. in Systems and Computing Engineering @ Uniandes, focus on AI",
   speaks: { spanish: "native", english: "B2, daily with international clients" },
   believes: "tests first, small scoped tasks, and AI as a teammate, not an autopilot",
@@ -39,6 +39,7 @@ const david = {
 ## 🔭 Right now
 
 - 🏗️ Leading the migration of 10 Odoo modules to a serverless AWS architecture with **SST, Lambda and DynamoDB**. Three specialized apps shipped so far.
+- 💬 Piloting a **WhatsApp AI agent** I built with LangGraph and Amazon Bedrock. Clinical trial participants use it to confirm or reschedule visits, and it updates Odoo through MCP with a full audit trail.
 - 🤖 Refining how a team ships with AI: clear designs, scoped tasks, tests as the contract.
 - 🎓 Studying for an **M.Sc. at Universidad de los Andes** with a focus on AI.
 - ☸️ Recently certified in **Architecting with Google Kubernetes Engine: Workloads** (Google Cloud).
